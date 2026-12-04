@@ -105,10 +105,10 @@
 ---
 
 <p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Myourkiu&theme=tokyonight" alt="Contributions" />
+  <img height="190" src="profile/top-langs.svg" alt="Most used languages" />
+  <img height="190" src="https://streak-stats.demolab.com?user=Myourkiu&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
 <p align="center">
-  <img height="190" src="profile/top-langs.svg" alt="Most used languages" />
-  <img height="190" src="https://streak-stats.demolab.com?user=Myourkiu&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Myourkiu&theme=tokyonight" alt="Contributions" />
 </p>
