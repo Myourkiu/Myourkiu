@@ -1,4 +1,4 @@
-name: Update stats card
+name: Update languages card
 
 on:
   schedule:
@@ -33,17 +33,17 @@ jobs:
       - name: Generate card
         env:
           PAT_1: ${{ secrets.PAT_1 }}
-        run: node .github/scripts/generate-stats-card.mjs .tools/github-readme-stats "${{ github.repository_owner }}" profile/stats.svg
+        run: node .github/scripts/generate-languages-card.mjs .tools/github-readme-stats "${{ github.repository_owner }}" profile/top-langs.svg
 
       - name: Commit if changed
         run: |
           rm -rf .tools
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/stats.svg
+          git add profile/top-langs.svg
           if git diff --cached --quiet; then
             echo "Sem mudanças."
           else
-            git commit -m "chore: update stats card"
+            git commit -m "chore: update languages card"
             git push
           fi
