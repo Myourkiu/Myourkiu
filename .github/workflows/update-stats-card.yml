@@ -1,0 +1,49 @@
+name: Update stats card
+
+on:
+  schedule:
+    - cron: "0 6 * * *" # todo dia às 06:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repo
+        uses: actions/checkout@v4
+
+      - name: Checkout card generator (pinned commit)
+        uses: actions/checkout@v4
+        with:
+          repository: anuraghazra/github-readme-stats
+          ref: 54a7985aeefda00d5eadb55b80c17c7f976c37d2
+          path: .tools/github-readme-stats
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install generator dependencies
+        working-directory: .tools/github-readme-stats
+        run: npm ci --omit=dev --no-audit --no-fund
+
+      - name: Generate card
+        env:
+          PAT_1: ${{ secrets.GITHUB_TOKEN }}
+        run: node .github/scripts/generate-stats-card.mjs .tools/github-readme-stats "${{ github.repository_owner }}" profile/stats.svg
+
+      - name: Commit if changed
+        run: |
+          rm -rf .tools
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/stats.svg
+          if git diff --cached --quiet; then
+            echo "Sem mudanças."
+          else
+            git commit -m "chore: update stats card"
+            git push
+          fi
