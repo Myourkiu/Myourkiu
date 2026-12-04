@@ -1,19 +1,13 @@
+# Hi, I'm Pedro Figueiredo 👋
+## Fullstack Developer | Passionate about programming since age 13. I love building clean, scalable, and modern web applications.  
+## Explore my repositories to see projects with **.NET, NestJS, React + Vite, and more**.
+
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&color=00FFD2&center=true&vCenter=true&width=520&lines=Hi%2C+I'm+Pedro+Figueiredo+%F0%9F%91%8B;Fullstack+Developer;A+Passionate+Learner!" alt="Hi, I'm Pedro Figueiredo" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&color=00FFD2&center=true&vCenter=true&width=600&height=50&lines=Fullstack+Developer;.NET%2C+NestJS+%26+React+%2B+Vite;Coding+since+I+was+13;Building+clean+%26+scalable+web+apps;A+Passionate+Learner!;Open+Source+Contributor" alt="Typing intro" />
 </p>
 
 <p align="center">
   <img width="100%" src="https://user-images.githubusercontent.com/74038190/212750155-3ceddfbd-19d3-40a3-87af-8d329c8323c4.gif" alt="Lofi night coding" />
-</p>
-
-<p align="center">
-  Fullstack developer, programming since I was 13.<br/>
-  I like building clean, scalable and modern web apps, these days mostly with <b>.NET</b>, <b>NestJS</b> and <b>React + Vite</b>.
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/pedrofigueiredodev/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://www.instagram.com/figpedroo"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
 ## 🌐 Frontend
@@ -100,6 +94,13 @@
 ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge\&logo=swagger\&logoColor=white)
 ![Prettier](https://img.shields.io/badge/prettier-%23F7B93E.svg?style=for-the-badge\&logo=prettier\&logoColor=black)
 ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white)
+
+---
+
+## 📡 Contact
+
+[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/pedrofigueiredodev/)
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge\&logo=Instagram\&logoColor=white)](https://www.instagram.com/figpedroo)
 
 ---
 
