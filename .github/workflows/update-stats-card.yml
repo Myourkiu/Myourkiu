@@ -32,7 +32,7 @@ jobs:
 
       - name: Generate card
         env:
-          PAT_1: ${{ secrets.GITHUB_TOKEN }}
+          PAT_1: ${{ secrets.PAT_1 }}
         run: node .github/scripts/generate-stats-card.mjs .tools/github-readme-stats "${{ github.repository_owner }}" profile/stats.svg
 
       - name: Commit if changed
