@@ -19,7 +19,7 @@ const langs = await fetchTopLanguages(username);
 const svg = renderTopLanguages(langs, {
   layout: "compact",
   langs_count: 8,
-  hide: ["shaderlab"],
+  hide: ["shaderlab", "rust"],
   theme: "tokyonight",
   hide_border: true,
   disable_animations: true,
